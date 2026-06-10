@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Memory Archive</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Pan & Zoom Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@panzoom/panzoom@4.5.1/dist/panzoom.min.js"></script>
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+    <div id="loading-screen">
+
+        <div class="loading-text">
+
+            Loading Memories...
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div id="progress"></div>
+
+        </div>
+
+        <div id="message"></div>
+
+    </div>
+
+
+    <!-- MOSAIC SCREEN -->
+
+    <div id="mosaic-screen">
+
+        <div id="zoom-container">
+
+            <img
+                src="mosaic.jpg"
+                id="mosaic"
+                alt="Mosaic Portrait">
+
+        </div>
+
+    </div>
+
+
+    <!-- MUSIC -->
+
+    <audio id="bgMusic">
+
+        <source
+            src="music.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+    <!-- SCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
